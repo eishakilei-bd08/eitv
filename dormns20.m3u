@@ -16,7 +16,9 @@
 
 
 
-
+#EXTINF:21025,90.Mr Bean Show
+#EXTVLCOPT:file-caching=1000
+https://www.dropbox.com/s/86zww54vybbqipw/Mr.%20Bean.mp4?raw=1
 
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 BDS1",মুভি
 https://www.googleapis.com/drive/v3/files/1PDnOaI8rR0lMZHldGDhtqGzFwRfaZmsa?alt=media&key=AIzaSyBIROBpb9p49Fpikb7NPGpStBdGrsBZjwQ
@@ -329,312 +331,318 @@ EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.clo
 
 
 
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-01
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-01
 https://pixeldrain.net/api/file/XWLrSZhc?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-02
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-02
 https://pixeldrain.net/api/file/nueW4ixP?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-03
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-03
 https://pixeldrain.net/api/file/kR74wjK5?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-04
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-04
 https://pixeldrain.net/api/file/ryafo4wB?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-05
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-05
 https://pixeldrain.net/api/file/B9HfxGqS?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-06
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-06
 https://pixeldrain.net/api/file/GXqaME7F?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-07
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-07
 https://pixeldrain.net/api/file/iHzLw5WS?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-08
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-08
 https://pixeldrain.net/api/file/4kfzGiWq?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-09
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-09
 https://pixeldrain.net/api/file/vrpQzp3t?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-10
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-10
 https://pixeldrain.net/api/file/qvDqiPXz?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-11
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-11
 https://pixeldrain.net/api/file/mi7MFqHr?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-12
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-12
 https://pixeldrain.net/api/file/TXwhwTDX?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben 10 (2005) S01",EP-13
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 (2005) S01",EP-13
 https://pixeldrain.net/api/file/wRvm9z6X?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-14
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-14
 https://pixeldrain.net/api/file/RxaYa9Bq?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-15
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-15
 https://pixeldrain.net/api/file/PRmN4VPu?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-16
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-16
 https://pixeldrain.net/api/file/Xy273VBB?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-17
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-17
 https://pixeldrain.net/api/file/dXfaYEgx?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-18
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-18
 https://pixeldrain.net/api/file/mgtnHiRD?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-19
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-19
 https://pixeldrain.net/api/file/CUY4igW3?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-20
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-20
 https://pixeldrain.net/api/file/fqkLbkD5?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-21
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-21
 https://pixeldrain.net/api/file/Vnx13p9R?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-22
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-22
 https://pixeldrain.net/api/file/19rWJs6F?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-23
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-23
 https://pixeldrain.net/api/file/DnKibwxM?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-24
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-24
 https://pixeldrain.net/api/file/m8XFRCSz?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-25
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-25
 https://pixeldrain.net/api/file/8GyzRvRW?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben 10 (2005) S02",EP-26
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16709196831080x605.jpg" group-title="Ben10 (2005) S02",EP-26
 https://pixeldrain.net/api/file/oCPisi91?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-27
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-27
 https://pixeldrain.net/api/file/asSnUwen?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-28
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-28
 https://pixeldrain.net/api/file/NpmXgF2B?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-29
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-29
 https://pixeldrain.net/api/file/cTk6M8Ph?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-30
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-30
 https://pixeldrain.net/api/file/kpq6u56C?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-31
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-31
 https://pixeldrain.net/api/file/FTrzvwK5?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-32
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-32
 https://pixeldrain.net/api/file/feg2gyh2?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-33
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-33
 https://pixeldrain.net/api/file/5xG9k21J?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-34
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-34
 https://pixeldrain.net/api/file/RQU2EzrS?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-35
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-35
 https://pixeldrain.net/api/file/xHJQRSiQ?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-36
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-36
 https://pixeldrain.net/api/file/HLedWdj7?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-37
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-37
 https://pixeldrain.net/api/file/Q8e9rtWx?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-38
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-38
 https://pixeldrain.net/api/file/8kZkp6qo?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben 10 (2005) S03",EP-39
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://www.cinematerial.com/p/500x/cp2ce8h1/ben-10-dvd-movie-cover.jpg?v=1456250780" group-title="Ben10 (2005) S03",EP-39
 https://pixeldrain.net/api/file/oGbq3aPN?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-40
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-40
 https://pixeldrain.net/api/file/729udDkp?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-41
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-41
 https://pixeldrain.net/api/file/vnHcEtTM?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-42
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-42
 https://pixeldrain.net/api/file/GvSJpAsj?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-43
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-43
 https://pixeldrain.net/api/file/zJWZPngp?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-44
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-44
 https://pixeldrain.net/api/file/9okSVMT7?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-45
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-45
 https://pixeldrain.net/api/file/taQKaszz?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-46
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-46
 https://pixeldrain.net/api/file/WgvcidQA?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-47
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-47
 https://pixeldrain.net/api/file/SrC6EjXD?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-48
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-48
 https://pixeldrain.net/api/file/SXhQzYMw?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-49
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-49
 https://pixeldrain.net/api/file/kFqnDbmG?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-50
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-50
 https://pixeldrain.net/api/file/xJ3eToom?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-51
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-51
 https://pixeldrain.net/api/file/AGWB8cUU?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben 10 (2005) S04",EP-52
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://static.wikia.nocookie.net/ben10/images/d/de/Ben_10_-_Season_4.png/revision/latest?cb=20190823080148" group-title="Ben10 (2005) S04",EP-52
 https://pixeldrain.net/api/file/UkogVoKZ?download
-#EXTINF:21025,90.Mr Bean Show
-#EXTVLCOPT:file-caching=1000
-https://www.dropbox.com/s/86zww54vybbqipw/Mr.%20Bean.mp4?raw=1
 
 
 
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-01
+
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-01
 https://pixeldrain.net/api/file/4kaXKQz1?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-02
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-02
 https://pixeldrain.net/api/file/2u9viWhh?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-03
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-03
 https://pixeldrain.net/api/file/TkA8NHQ7?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-04
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-04
 https://pixeldrain.net/api/file/4T3YV6hs?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-05
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-05
 https://pixeldrain.net/api/file/uvgitB77?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-06
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-06
 https://pixeldrain.net/api/file/cA8wvRi3?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-07
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-07
 https://pixeldrain.net/api/file/jp4xKRbA?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-08
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-08
 https://pixeldrain.net/api/file/GpHhbh3k?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-09
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-09
 https://pixeldrain.net/api/file/uG4R8CKX?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-10
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-10
 https://pixeldrain.net/api/file/tLirRcJG?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-11
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-11
 https://pixeldrain.net/api/file/v88h7Gsy?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-12
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-12
 https://pixeldrain.net/api/file/rMjVaCxL?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-13
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-13
 https://pixeldrain.net/api/file/xwLYCXsz?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-14
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-14
 https://pixeldrain.net/api/file/XZ2PzjGX?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-15
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-15
 https://pixeldrain.net/api/file/zFmxivDW?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-16
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-16
 https://pixeldrain.net/api/file/jzyKp6X2?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-17
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-17
 https://pixeldrain.net/api/file/q6AVXiyZ?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-18
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-18
 https://pixeldrain.net/api/file/UbZbBP2R?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-19
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-19
 https://pixeldrain.net/api/file/P9RV5tWo?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-20
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-20
 https://pixeldrain.net/api/file/7uaYH8Gz?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-21
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-21
 https://pixeldrain.net/api/file/ohe1aMqp?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-22
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-22
 https://pixeldrain.net/api/file/RLCaRUzn?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-23
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-23
 https://pixeldrain.net/api/file/aG3GoYVG?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-24
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-24
 https://pixeldrain.net/api/file/fwP85YGu?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-25
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-25
 https://pixeldrain.net/api/file/7asGLCVW?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-26
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-26
 https://pixeldrain.net/api/file/kcA4kv6Q?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-27
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-27
 https://pixeldrain.net/api/file/w6K4GWZ3
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-28
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-28
 https://pixeldrain.net/api/file/vUFhxz8b
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-29
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-29
 https://pixeldrain.net/api/file/VBydxcV8
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-30
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-30
 https://pixeldrain.net/api/file/VcgEJhrx
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-31
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-31
 https://pixeldrain.net/api/file/QfetZBB2
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-32
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-32
 https://pixeldrain.net/api/file/5Zu58SBp
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-33
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-33
 https://pixeldrain.net/api/file/cXS1zzNf
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-34
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-34
 https://pixeldrain.net/api/file/MDfYaXcc
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-35
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-35
 https://pixeldrain.net/api/file/zadkBbhK
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-36
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-36
 https://pixeldrain.net/api/file/zgnEddhM
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-37
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-37
 https://pixeldrain.net/api/file/K6C6hxc1
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-38
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-38
 https://pixeldrain.net/api/file/rVKUizKx
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-39
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-39
 https://pixeldrain.net/api/file/3FC49Hr7
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-40
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-40
 https://pixeldrain.net/api/file/ewEytkCC
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-41
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-41
 https://pixeldrain.net/api/file/3kL9FvVW
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-42
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-42
 https://pixeldrain.net/api/file/F1nXh4Mn
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-43
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-43
 https://pixeldrain.net/api/file/vJytDBmY
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-44
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-44
 https://pixeldrain.net/api/file/1waN2icK
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-45
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-45
 https://pixeldrain.net/api/file/KiuMNzR2
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Ben 10: Alien Force [Hindi]",EP-46
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlV_Q6rLFWWvAiMy0HGJiXA0-isWSMKliDOM0M9NoOecYUVgdyg8dDR37e&s=10" group-title="Alien Force [Hindi]",EP-46
 https://pixeldrain.net/api/file/twhYXgDe
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-01
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-01
 https://pixeldrain.net/api/file/g9X6pfdM?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-02
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-02
 https://pixeldrain.net/api/file/MZh7LeZP?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-03
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-03
 https://pixeldrain.net/api/file/9at6Egd7?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-04
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-04
 https://pixeldrain.net/api/file/Jxgf1CnE?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-05
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-05
 https://pixeldrain.net/api/file/c6F3vP1R?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-06
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-06
 https://pixeldrain.net/api/file/rKzC9wEs?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-07
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-07
 https://pixeldrain.net/api/file/fgq518e3?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-08
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-08
 https://pixeldrain.net/api/file/W2JjpwXt?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-09
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-09
 https://pixeldrain.net/api/file/jKX4ijkT?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-10
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-10
 https://pixeldrain.net/api/file/N7GZ8dmA?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-11
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-11
 https://pixeldrain.net/api/file/z6mFkRVo?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-12
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-12
 https://pixeldrain.net/api/file/LwG7nhqh?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-13
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-13
 https://pixeldrain.net/api/file/3FeLZbWc?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-14
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-14
 https://pixeldrain.net/api/file/oZsa2ceU?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-15
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-15
 https://pixeldrain.net/api/file/FWzxjjnG?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-16
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-16
 https://pixeldrain.net/api/file/WyF3Q48v?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-17
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-17
 https://pixeldrain.net/api/file/E13oET3m?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-18
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-18
 https://pixeldrain.net/api/file/9ZTCmCWG?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-19
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-19
 https://pixeldrain.net/api/file/mWruZjbd?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-20
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-20
 https://pixeldrain.net/api/file/dRKD9hF6?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-21
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-21
 https://pixeldrain.net/api/file/mgietUub?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-22
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-22
 https://pixeldrain.net/api/file/Lto9FjrB?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-23
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-23
 https://pixeldrain.net/api/file/fD7xRrJC?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-24
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-24
 https://pixeldrain.net/api/file/dfkVg3UK?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-25
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-25
 https://pixeldrain.net/api/file/Vd79z7nK?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-26
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-26
 https://pixeldrain.net/api/file/HMgnVMCF?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-27
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-27
 https://pixeldrain.net/api/file/nLfVgApL?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-28
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-28
 https://pixeldrain.net/api/file/AFtLKFn6?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-29
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-29
 https://pixeldrain.net/api/file/XYtMEZs9?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-30
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-30
 https://pixeldrain.net/api/file/iuJUGejv?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-31
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-31
 https://pixeldrain.net/api/file/dWuyBCoP?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-32
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-32
 https://pixeldrain.net/api/file/PzjS6GLv?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-33
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-33
 https://pixeldrain.net/api/file/eRGnXNHk?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-34
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-34
 https://pixeldrain.net/api/file/9H9LNYjz?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-35
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-35
 https://pixeldrain.net/api/file/yDGBLn9Q?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-36
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-36
 https://pixeldrain.net/api/file/AoUCa2FT?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-37
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-37
 https://pixeldrain.net/api/file/t9qwBobZ?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-38
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-38
 https://pixeldrain.net/api/file/pGBs15gB?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-39
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-39
 https://pixeldrain.net/api/file/AJhMKUtx?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-40
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-40
 https://pixeldrain.net/api/file/pRxfiniS?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-41
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-41
 https://pixeldrain.net/api/file/3NoMpsRG?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-42
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-42
 https://pixeldrain.net/api/file/SPnEWoox?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-43
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-43
 https://pixeldrain.net/api/file/gM7a1e82?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-44
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-44
 https://pixeldrain.net/api/file/9E9aBrML?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-45
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-45
 https://pixeldrain.net/api/file/sAou9YTh?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-46
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien [Hindi]",EP-46
 https://pixeldrain.net/api/file/VqLLFad4?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-47
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien",EP-47
 https://pixeldrain.net/api/file/3xQqaATz?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-48
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien",EP-48
 https://pixeldrain.net/api/file/GUUaQzEP?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-49
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien",EP-49
 https://pixeldrain.net/api/file/GXPbPDk9?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-50
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien",EP-50
 https://pixeldrain.net/api/file/fyjuyS6A?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-51
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien",EP-51
 https://pixeldrain.net/api/file/S4JnPcAM?download
-#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ben 10: Ultimate Alien [Hindi]",EP-52
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Nle2PdBmlhQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDKuxSqddNL9SVRC1faUVCW8G-PIA" group-title="Ultimate Alien",EP-52
 https://pixeldrain.net/api/file/HrPWrrwB?download
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThoJZUoPKdbw2ZkXDSGTb3ETMaF4rpfT2s2ca0Pin-po0xALpZzWbz47Q&s=10" group-title="Doramon Movies",Nobita Earth Symphony (2024)
 https://pixeldrain.net/api/file/imfuWRFs?download
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/RNhqT4gj2Eo/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDSy64VeSQZRu2I8_AmQXtfUfcPIw" group-title="Doramon Movies",Nobita's Sky Utopia (2023)
@@ -1047,6 +1055,11 @@ https://pixeldrain.net/api/file/xx2L3Zx7?download
 https://pixeldrain.net/api/file/j7y7ZEWP?download
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-name="Episode 01" tvg-logo="https://images.justwatch.com/poster/339819677/s166/season-10.jpg" group-title="Doraemon Season 10",Episode 48
 https://pixeldrain.net/api/file/Q14msgZV?download
+
+
+
+
+
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-name="Episode 01" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi2q4-7myJaBDZh504ZzeIS2acbn4WvFXzxMbIJKnraA&s=10" group-title="Doraemon Season 09",Episode 01
 https://pixeldrain.net/api/file/wHsbLbn1?download
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-name="Episode 01" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi2q4-7myJaBDZh504ZzeIS2acbn4WvFXzxMbIJKnraA&s=10" group-title="Doraemon Season 09",Episode 02
