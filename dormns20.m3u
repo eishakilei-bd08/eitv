@@ -283,10 +283,10 @@ http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/Shin-Chan%20Movies%20Collec
 http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/Shin-Chan%20Movies%20Collection%201080p%20%5BMulti%20Audio%5D/Shin%20Chan%20in%20Treasures%20Of%20the%20Buri%20Buri%20Kingdom%20%281994%29%20Uncensored%201080p%20HEVC%2010bit%20WEB-DL%20%5BHindi%20DDP2.0-Jap%202.0%5D%20%5BTW4all%5D.mkv
 #EXTINF:-1, group-title="⏰4K⏰" tvg-logo="http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/Shin-Chan%20Movies%20Collection%201080p%20%5BMulti%20Audio%5D/000.jpg",ShinChan
 http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/Shin-Chan%20Movies%20Collection%201080p%20%5BMulti%20Audio%5D/Shin%20Chan%20Go%20Go%20Hokaido%20%281996%29%20Uncensored%20480p%20x265%2010bit%20Multi%20Audio%20%5BTW4all%5D.mkv
-
-
-
-
+#EXTINF:-1, group-title="⏰4K⏰" tvg-logo="http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/%282016%29/Motu%20Patlu-King%20of%20Kings%20%282016%29%20720p%20WEBRip/a_AL_.jpg",Motu
+http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/%282016%29/Motu%20Patlu-King%20of%20Kings%20%282016%29%20720p%20WEBRip/Motu%20Patlu%20King%20of%20Kings%20%282016%29%20Hindi%20720p%20WEBRip%20x264%20AAC%20-%20mkvCinemas.mkv
+#EXTINF:-1, group-title="⏰4K⏰" tvg-logo="http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/%282016%29/Chhota%20Bheem-Himalayan%20Adventure%20%282016%29%20720p/a1er.jpg",Cota Bim
+http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/%282016%29/Chhota%20Bheem-Himalayan%20Adventure%20%282016%29%20720p/Chhota%20Bheem%20Himalayan%20Adventure%202016%20Hindi%20720p%20DvDRip%20x264%20AAC%20-%20Hon3y.mkv
 #EXTINF:21025,90.Mr Bean Show
 #EXTVLCOPT:file-caching=1000
 https://www.dropbox.com/s/86zww54vybbqipw/Mr.%20Bean.mp4?raw=1
@@ -407,6 +407,8 @@ http://vod.cineplexbd.net:8081/tv-series/Animation%20Series/Bangla%20Animation/G
 http://vod.cineplexbd.net:8081/tv-series/Animation%20Series/Bangla%20Animation/Gopal%20Bhar%20%282016%29/Season%201/%20Gopal%20Bhar%20%20New%20Episode%2004.mp4/tracks-v1a1/mono.m3u8
 
 
+#EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/%282012%29/Ben%2010-Destroy%20All%20Aliens%20%282012%29%20720p%20AMZN%20%5BMulti%20Audio%5D/a_AL_.jpg",Ben 10
+http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/%282012%29/Ben%2010-Destroy%20All%20Aliens%20%282012%29%20720p%20AMZN%20%5BMulti%20Audio%5D/Ben%2010%20Destroy%20All%20Aliens%20%282012%29%20720p%20AMZN-WEB%20x264%20ESub%20%5BMulti%20Audio%5D%5BHindi%202.0%2BEnglish%202.0%2BMulti%202.0%5D%20-TW4all.mkv
 
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/SubCategoryMoblieLarge/16715292731080x605.jpg" group-title="Ben10 BDS1",মুভি
 https://www.googleapis.com/drive/v3/files/1PDnOaI8rR0lMZHldGDhtqGzFwRfaZmsa?alt=media&key=AIzaSyBIROBpb9p49Fpikb7NPGpStBdGrsBZjwQ
