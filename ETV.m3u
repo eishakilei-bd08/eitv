@@ -164,17 +164,21 @@ https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
 
 
 
+#EXTINF:-1 tvg-logo="http://greenpa1.com/starsports1.png" group-title="Live",STAR SPORTS 1ᴴᴰ
+https://livetv.shamon-cable.net:8443/Star-sports-1/tracks-v1a1/mono.m3u8
+http://103.135.253.32:8080/STAR-SPORTS-1-HD/index.m3u8
+#EXTINF:-1 tvg-logo="http://greenpa1.com/starsports2.png" group-title="Live",STAR SPORTS 2ᴴᴰ
+http://198.195.239.50:8095/STAR-SPORTS.3/video.m3u8
+#EXTINF:-1 tvg-logo="http://greenpa1.com/ss3.png" group-title="Live",STAR SPORTS 3ᴴᴰ
+https://livetv.shamon-cable.net:8443/Star-sports-3/tracks-v1a1/mono.m3u8
 
-https://livetv.shamon-cable.net:8443/Star-sports-1/tracks-v1a1/mono.m3u8http://103.135.253.32:8080/STAR-SPORTS-1-HD/index.m3u8
-
-http://198.195.239.50:8095/STAR-SPORTS.3/video.m3u8https://livetv.shamon-cable.net:8443/Star-sports-3/tracks-v1a1/mono.m3u8https://ranapkz.site/TATABD/play.php?id=167577&format=.m3u8|User-Agent=RANAPK
 
 https://livetv.shamon-cable.net:8443/Star-select-1/tracks-v1a1/mono.m3u8
 
 https://livetv.shamon-cable.net:8443/Star-select-2/tracks-v1a1/mono.m3u8
 
 https://livetv.shamon-cable.net:8443/Unite8-sports-1/tracks-v1a1/mono.m3u8
-
+#EXTINF:-1 tvg-logo="http://greenpa1.com/ptvsporthd.png" group-title="L",PTV
 https://livetv.shamon-cable.net:8443/PTV/tracks-v1a1/mono.m3u8
 
 https://livetv.shamon-cable.net:8443/Star-Movies/tracks-v1a1/mono.m3u8
@@ -200,13 +204,19 @@ https://livetv.shamon-cable.net:8443/Z-Cinema/index.m3u8#skym3u.dev
 https://livetv.shamon-cable.net:8443/9XM/index.m3u8#skym3u.dev 
 
 
-#EXTINF:-1 tvg-name="Star Plus HD" group-title="Free HD",Star Plus HDhttps://livetv.shamon-cable.net:8443/Star-Plus-HD/index.m3u8#EXTINF:-1 tvg-name="Star Gold HD" group-title="Free HD",Star Gold HD
+#EXTINF:-1 tvg-name="Star Plus HD" group-title="Free HD",Star Plus HD
+https://livetv.shamon-cable.net:8443/Star-Plus-HD/index.m3u8
+#EXTINF:-1 tvg-name="Star Gold HD" group-title="Free HD",Star Gold HD
 
-#EXTINF:-1 tvg-name="Star Gold Select" group-title="Free HD",Star Gold Selecthttps://livetv.shamon-cable.net:8443/StarGoldSelect/index.m3u8
+#EXTINF:-1 tvg-name="Star Gold Select" group-title="Free HD",Star Gold Select
+https://livetv.shamon-cable.net:8443/StarGoldSelect/index.m3u8
 
-https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8 #EXTINF:-1 tvg-id="ColorsBangla.in@HD",Colors Bangla HD (1080p) 
+https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8 
+#EXTINF:-1 tvg-id="ColorsBangla.in@HD",Colors Bangla HD (1080p) 
 
-#EXTINF:-1 tvg-id="ColorsBangla.in@HD",Colors Bangla HD (1080p) https://livetv.shamon-cable.net:8443/Colors-bangla/index.m3u8 #EXTINF:-1 tvg-id="ColorsCineplex.in@SD",Colors Cineplex (576p) 
+#EXTINF:-1 tvg-id="ColorsBangla.in@HD",Colors Bangla HD (1080p) 
+https://livetv.shamon-cable.net:8443/Colors-bangla/index.m3u8 
+#EXTINF:-1 tvg-id="ColorsCineplex.in@SD",Colors Cineplex (576p) 
 
 https://livetv.shamon-cable.net:8443/Colors-HD/index.m3u8
 
