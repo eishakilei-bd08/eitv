@@ -90,6 +90,131 @@ https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
 #EXTINF:-1 tvg-id="SATV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sa-tv.png" group-title="Bangladesh",SA TV
 https://iptvlive.ahmed-bd-org.workers.dev/sa-tv-1/index.m3u8
 
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hvRgj26W/20250529-105408.png" group-title="PRO✅",Star Jalsha HD
+https://flussonic.defineatoz.com/StarjalshaHD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ry5MbLR8/20250529-105712.png" group-title="PRO✅",Zee Bangla HD
+https://flussonic.defineatoz.com/zeebangla/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Sun Bangla" tvg-name="Sun Bangla" group-title="PRO✅" tvg-language="Bengali" tvg-logo="https://sund-images.sunnxt.com/194388/1000x1000_SunBangla_194388_e43854b6-9f7e-48cb-9540-e2efb1379739.jpg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",Sun Bangla
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+#EXTHTTP:{"Origin":"https://www.sunnxt.com","Referer":"https://www.sunnxt.com/"}
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key=01f7b9f7bf7e425f86d6dfd478390e3f:5fde68100a7856d055038236ffc7c84a
+https://livestream7.sunnxt.com/bf76ee92dd01473bb2eb57d137294484/SunBanglaB_IN_index.mpd
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hvRgj26W/20250529-105408.png" group-title="PRO✅",Star Jalsha HD
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ry5MbLR8/20250529-105712.png" group-title="PRO✅",Zee Bangla HD
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqgJkbLq/20250529-111438.png" group-title="PRO✅",Sony Aath
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/G3gmTZRs/20260204-142159.png" group-title="PRO✅",Jalsha Movies SD
+https://box.bbaria.net:8083/Jalsha_Movie/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/T2nGNxc8/20250707-053157.png" group-title="PRO✅",Jalsha Movies HD
+http://tv.cloudcdn.me/live.ts?channelId=117&uid=7245&deviceMac=00:1A:79:4A:02:91
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Zq0JDBpg/20250529-110358.png" group-title="PRO✅",Zee Bangla Cinema
+https://toffee.sm-monirul-islam-rs.workers.dev/zee_bangla_cinema/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/13pfykGD/20250602-220936.png" group-title="PRO✅",Colors Bangla Cinema
+http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=sbox
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pdy3k1qZ/20251202-090150.png" group-title="PRO✅",Colors
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8
+
+https://livetv.shamon-cable.net:8443/StarGold/index.m3u8
+
+
+https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
+
+
+https://livetv.shamon-cable.net:8443/Eurosport-HD/index.m3u8
+
+
+https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
+
+https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
+
+https://livetv.shamon-cable.net:8443/StarGoldSelect/index.m3u8
+
+https://livetv.shamon-cable.net:8443/Jalsha-Movies/index.m3u8
+
+https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
+
+
+#EXTINF:-1 tvg-id="SonyAath.in@SD",Sony Aath (576p) http://103.135.253.32:8080/SONY_AATH/index.m3u8 #EXTINF:-1 tvg-id="Colors.in@HD",Colors HD (1080p) https://livetv.shamon-cable.net:8443/Colors-HD/index.m3u8 #EXTINF:-1 tvg-id="ColorsBangla.in@HD",Colors Bangla HD (1080p) https://livetv.shamon-cable.net:8443/Colors-bangla/index.m3u8 #EXTINF:-1 tvg-id="ColorsBanglaCinema.in@SD",Colors Bangla Cinema (576p) https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8 
+
+https://livetv.shamon-cable.net:8443/Eurosport-HD/index.m3u8 
+
+https://livetv.shamon-cable.net:8443/Enterr10bangla/index.m3u8 
+
+https://livetv.shamon-cable.net:8443/Jalsha-Movies/index.m3u8 
+
+https://livetv.shamon-cable.net:8443/sony_yay/index.m3u8 
+
+https://livetv.shamon-cable.net:8443/Sony-8/index.m3u8 
+
+https://livetv.shamon-cable.net:8443/Star-Jalsha/index.m3u8
+
+
+
+https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8
+
+
+https://livetv.shamon-cable.net:8443/Star-Movies/index.m3u8
+
+https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
+
+
+
+
+
+https://livetv.shamon-cable.net:8443/Star-sports-1/tracks-v1a1/mono.m3u8http://103.135.253.32:8080/STAR-SPORTS-1-HD/index.m3u8
+
+http://198.195.239.50:8095/STAR-SPORTS.3/video.m3u8https://livetv.shamon-cable.net:8443/Star-sports-3/tracks-v1a1/mono.m3u8https://ranapkz.site/TATABD/play.php?id=167577&format=.m3u8|User-Agent=RANAPK
+
+https://livetv.shamon-cable.net:8443/Star-select-1/tracks-v1a1/mono.m3u8
+
+https://livetv.shamon-cable.net:8443/Star-select-2/tracks-v1a1/mono.m3u8
+
+https://livetv.shamon-cable.net:8443/Unite8-sports-1/tracks-v1a1/mono.m3u8
+
+https://livetv.shamon-cable.net:8443/PTV/tracks-v1a1/mono.m3u8
+
+https://livetv.shamon-cable.net:8443/Star-Movies/tracks-v1a1/mono.m3u8
+
+
+https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
+
+https://livetv.shamon-cable.net:8443/Star-Jalsha/index.m3u8
+
+https://livetv.shamon-cable.net:8443/Z-Cinema/index.m3u8
+
+https://livetv.shamon-cable.net:8443/9XM/index.m3u8
+
+https://livetv.shamon-cable.net:8443/T-Sports-FHD/index.m3u8
+
+https://livetv.shamon-cable.net:8443/beINSports3/index.m3u8
+
+https://livetv.shamon-cable.net:8443/SkySportsF1/index.m3u8
+
+
+https://livetv.shamon-cable.net:8443/Z-Cinema/index.m3u8#skym3u.dev 
+
+https://livetv.shamon-cable.net:8443/9XM/index.m3u8#skym3u.dev 
+
+
+#EXTINF:-1 tvg-name="Star Plus HD" group-title="Free HD",Star Plus HDhttps://livetv.shamon-cable.net:8443/Star-Plus-HD/index.m3u8#EXTINF:-1 tvg-name="Star Gold HD" group-title="Free HD",Star Gold HD
+
+#EXTINF:-1 tvg-name="Star Gold Select" group-title="Free HD",Star Gold Selecthttps://livetv.shamon-cable.net:8443/StarGoldSelect/index.m3u8
+
+https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8 #EXTINF:-1 tvg-id="ColorsBangla.in@HD",Colors Bangla HD (1080p) 
+
+#EXTINF:-1 tvg-id="ColorsBangla.in@HD",Colors Bangla HD (1080p) https://livetv.shamon-cable.net:8443/Colors-bangla/index.m3u8 #EXTINF:-1 tvg-id="ColorsCineplex.in@SD",Colors Cineplex (576p) 
+
+https://livetv.shamon-cable.net:8443/Colors-HD/index.m3u8
+
+
+
+
+
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/V6rgYGJk/Jamuna-Tv.jpg" group-title="ETV🍁",JAMUNA TV
 https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jamuna-test-sample-ok.stream/playlist.m3u8|Referer=https://statiics.ncare.live/
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/t4pBhNMB/My-Tv.jpg" group-title="ETV🍁",MY TV HD
