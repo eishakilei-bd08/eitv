@@ -183,7 +183,13 @@ https://livetv.shamon-cable.net:8443/PTV/tracks-v1a1/mono.m3u8
 
 https://livetv.shamon-cable.net:8443/Star-Movies/tracks-v1a1/mono.m3u8
 
+#EXTVLCOPT:http-user-agent=DevM3U-Player
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/disneych.png" group-title="KIDS CHANNELS", DISNEY CHANNEL [IN]
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
+#EXTVLCOPT:http-user-agent=DevM3U-Player tvg-logo="https://i.ibb.co/55zvH8Z/Picsart-23-06-09-19-57-34-590.png"
 
+#EXTINF:-1 group-title="INFOTAINMENT CHANNELS", DISCOVERY HD (BANGLA)
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/98872.ts
 https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
 
 https://livetv.shamon-cable.net:8443/Star-Jalsha/index.m3u8
