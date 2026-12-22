@@ -212,7 +212,14 @@ https://livetv.shamon-cable.net:8443/Colors-HD/index.m3u8
 
 
 
-
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zPFbF67/20240826-230349.png?ref=skym3u.dev" group-title="General",EKUSHEY TV HD
+http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8#skym3u.dev
+#EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/12282/logo/240x240/mobile_logo_671378001663674667.png?ref=skym3u.dev" group-title="General",MOVIE BANGLA
+http://alvetv.com/moviebanglatv/8080/index.m3u8#skym3u.dev
+#EXTINF:-1 tvg-logo="https://www.deshitv.com/images//bangla_logo/DeshTV24-BanglaLogo.png?ref=skym3u.dev" group-title="General",Deshi Tv
+https://deshitv.deshitv24.net/live/myStream/playlist.m3u8#skym3u.dev
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gTnzXlx.png?ref=skym3u.dev" group-title="General",Me Tv
+https://iptvbd.live/metv1080/1080.m3u8#skym3u.dev
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/V6rgYGJk/Jamuna-Tv.jpg" group-title="ETV🍁",JAMUNA TV
