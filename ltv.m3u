@@ -13,7 +13,7 @@
 
 
 
-##EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPAbLkfGY3GNU6F7z4B1mzxn7Q0_b5queLQiFNmlWGhw&s=10",Gopal Bhar
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPAbLkfGY3GNU6F7z4B1mzxn7Q0_b5queLQiFNmlWGhw&s=10",Gopal Bhar
 https://183.giatvcdn.com/giatvplayout7/giatv-212178/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNys_tABy8wFovL2yW-wsDOVthPZzwxjQDTwUmMRBzMQ&s=10",Bantul The Gret
 https://183.giatvcdn.com/giatvplayout7/giatv-212451/playlist.m3u8
