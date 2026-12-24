@@ -15,52 +15,54 @@
 
 
 
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kO8uM2Iwy-Ydtu6i3Gsku6Q2dskadTbtOUIEZ7BvGdNWQ=s900-c-k-c0x00ffffff-no-rj" group-title="PRO✅",GAAN BANGLA
+https://server.gaanbangladark.workers.dev/index.m3u8
+#EXTINF:-1 tvg-id="7XPunjabi.in" tvg-name="7X Punjabi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7x-punjabi.png" tvg-chno="170" channel-id="7XPunjabi.in" group-title="PRO✅",7X Punjabi🌀
+https://cdn2.in/7xPunjabihls/live.m3u8
+#EXTINF:-1 group-title="PRO✅" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/YRF_Music.png",YRF MUSIC🌀
+https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
+#EXTINF:-1  tvg-logo="https://i.postimg.cc/x8TbRJp2/Zoom.jpg" group-title="PRO✅",Zoom🌀
+https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/x8TbRJp2/Zoom.jpg" group-title="PRO✅",ZOOM🌀
+https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+#EXTINF:-1 tvg-id="ETVBeats.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="PRO✅",ETV Beats🌀
+https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/QCbJNZwX/9xm.jpg" group-title="PRO✅",9XM🌀
+https://wiselp.wiseplayout.com/9XM/SD504/SD504.m3u8
 
 
-
-
-
-
-#EXTM3U
-#EXTINF:-1 tvg-logo="",8XM
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sgB7qWjf/8xm.jpg" group-title="PRO✅",8XM🌀
 https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="",9x Jalwa
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/70fca4d1-156e-4c03-baa4-9a4b602e33d5/0.m3u8
-
-#EXTINF:-1 tvg-logo="",9XM
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FHd0DJC4/IMG-1762538303345-2.jpg" group-title="PRO✅",HINDI HITS🌀
+http://146.59.253.52:8080/hindihitshd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nh6BJLr4/Jalwa.jpg" group-title="PRO✅",JALWA🌀
+https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fbmXThS6/Yrf-Music.jpg" group-title="PRO✅",YRF MUSIC🌀
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/x8TbRJp2/Zoom.jpg" group-title="PRO✅",ZOOM🌀
+https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+##EXTINF:-1 tvg-logo="https://i.postimg.cc/QCbJNZwX/9xm.jpg" group-title="PRO✅",9XM🌀
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://wiselp.wiseplayout.com/9XM/master.m3u8
-
-#EXTINF:-1 tvg-logo="",9XM
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/QCbJNZwX/9xm.jpg" group-title="PRO✅",9XM🌀
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8
 
-#EXTINF:-1 tvg-logo="",A Sports HD
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://tvsen7.aynaott.com/asports-bkp/index.m3u8
-
-#EXTINF:-1 tvg-logo="",Aakash Aath
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://public.iptv-channels.workers.dev/tvs5/Wm9Lv2RjZGT6/index.m3u8
-
-#EXTINF:-1 tvg-logo="",Action Hollywood Movies
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png" group-title="PRO✅",Bhojpuri Cinema🎬
+https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084" tvg-logo="https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084" group-title="PRO✅",Hindi Movie Classic🎬
+https://vods2.aynaott.com/hindimovies/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/k5GR2LYM/B4u-Movies.jpg" group-title="PRO✅",B4U KADAK🎬
+https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="101" tvg-logo="https://github.com/sonamul4545/Channel_logo-s/blob/main/Goldmines%20Movie.jpg?raw=true" group-title="PRO✅",GOLD Star🎬
+https://moviethls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="f1acb290-c4c1-4010-8226-3f88b203c79c" tvg-name="Action Hollywood Movies" tvg-logo="https://s3.aynaott.com/storage/baef6dd41c3ee6fabbb59bb8403cc1eb" group-title="PRO✅",Action Hollywood Movies🎬
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="f1acb290-c4c1-4010-8226-3f88b203c79c" tvg-name="Action Hollywood Movies" tvg-logo="https://s3.aynaott.com/storage/baef6dd41c3ee6fabbb59bb8403cc1eb" group-title="PRO✅",Action Hollywood Movies2🎬
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="",Action Hollywood Movies
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb543d1e786c6d8984c83e64cef341a5f9661fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87ea341763a1d759f9bac7bc089655ce183503528b37b1e51ff0e14c0530a60dcef1510ca6ce02a4b43aa4d6d0e63dbea50ad764f93890b8e62288afbdc7c6b745859820f08edf658f2f7e9594c8e3ac3092d72b1178023fb68fba668a9baa60ac014da27a541decad2b4e922f3e5b1f87d9a804e6d79317498fa12fb70969ea8ff4d319d7a2904693d5d0da28c2f1ffc296754f9f4caff41f605c79a2c8e6e75d46822e1b542e83af973c2c546a1a6ba95242b5df5940b3175e08da4fb2ef32a1a2f21f5c9a43d8c596e458271e927b203383191b2ef1c85c814ac4642ef84441222c99d499ad2e7cdbff0c57d952bcec8e38b7d6c7a235552c80df9da5ad2278b2cf38e0b77081604bf8c0f95d38a10602b0fa1855ddf1c54eb8bdad38f5f6b9b203d53fa65df541d239d613f32b55f8cf0565b80280e8a222ebb0965f225d28c6ca4f795b57c7edfb9ea4de566e3b90ba88724a07f395f0dabb2611f724573d4e1711e721ee740f7d8deee670363bda7991ea19289ef8071da17972a3b77aefa82bb074d0684e367/104/640x360_1020800/index.m3u8
 
 #EXTINF:-1 tvg-logo="",Al-Jazeera HD
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
@@ -82,65 +84,30 @@ https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/la
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="",AmarBangla
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/live-orgin/amarbanglatv.stream/chunks.m3u8?nimblesessionid=1387539351
-
-#EXTINF:-1 tvg-logo="",AmarBangla
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/live-orgin/amarbanglatv.stream/l_14624855_35220100_2934.png?nimblesessionid=1387539351
 
 #EXTINF:-1 tvg-logo="",AMC Anime
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://wurlrainbowmedia.global.transmit.live/hls/68c497de18e2a74e37774fb3/v1/amc_anime_x_hidive_1/lg_us/latest/main/hls/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="",AMC Anime
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://wurlrainbowmedia.global.transmit.live/us-east-1-a/manifest/68c497de18e2a74e37774fb3/c4d3ff7c-5cf6-45f9-9b6f-dceaf1278e15/v1/amc_anime_x_hidive_1/lg_us/latest/main/hls/video-avc1.640029-mp4a.40.2-0.m3u8?h=216&sessionStart=1797400590874&tlSession=zq-BRaPQlHQlibk3bLQoSqpgLwfxQH6PeWR-PpEo_-phgfkpZctcUhZSePrZ5u8OP8CZvN_zWC3Gy9lmwz3FuyM6sU7VUeORDo-mq39Atu2NDq6vFFBeR6S0pz6wlWh4UHhU4t4anU0N9IKla6uv5UNkyRl8pZ-z04IKAC9g4YtTd_Gw0zoBFmmwVZ0S4ITukboeETtejW8uxBeH64LwbcMfksiD3mVFBMAjYZ5AwwqwlfbRgQo661wQGPLAqut9X-40RLuN4L3O5XKt3k5EEYNm998CtqABmCKUIX6gJ6UbvlzlDhjgzbKS3Vv6HvpxXi06wGWWsf9AerPeb29JjXtZBMcP9aN1_1wajTmHMtkH5qTvNwES3E0YJ3AJ41sG&tlSessionVer=2&uid=__USER_ID__&w=384
-
-#EXTINF:-1 tvg-logo="",Ananda TV
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://torongoplus-bd.netlify.app/api/live/ch36.m3u8?token=@torongoplus
 
 #EXTINF:-1 tvg-logo="",And Pictures
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8
 
-#EXTINF:-1 tvg-logo="",And Pictures
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t_720/index.m3u8
 
 #EXTINF:-1 tvg-logo="",And TV HD
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8
 
-#EXTINF:-1 tvg-logo="",And TV HD
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k_720/index.m3u8
 
 #EXTINF:-1 tvg-logo="",Animal Planet Hindi
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
 
-#EXTINF:-1 tvg-logo="",Animal Planet Hindi
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd_720/index.m3u8
-
-#EXTINF:-1 tvg-logo="",Animax HD
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://animax.iptv-channels.workers.dev/torongoplus/index.m3u8
 
 #EXTINF:-1 tvg-logo="",ARY Digital HD
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
@@ -152,15 +119,6 @@ https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8
 
-#EXTINF:-1 tvg-logo="",Ary News
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/ARYNewsH264_1080p.m3u8?isSubM3u8=1
-
-#EXTINF:-1 tvg-logo="",ARY QTV
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://app.ncare.live/live-orgin/deentv.stream/live-orgin/deentv.stream/l_10132325_948325686_118757.png?nimblesessionid=1387539799
 
 #EXTINF:-1 tvg-logo="",ARY QTV
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
@@ -172,55 +130,19 @@ https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://without-subscription.iptv-channels.workers.dev/live/ch35.m3u8?token=@torongoplus
 
-#EXTINF:-1 tvg-logo="",ATN Bangla
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://torongoplus-bd.netlify.app/api/live/ch10.m3u8?token=@torongoplus
 
 #EXTINF:-1 tvg-logo="",ATN Bangla UK
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="",ATN Bangla UK
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://app.ncare.live/live-orgin/atnbanglauk-off.stream/live-orgin/atnbanglauk-off.stream/chunks.m3u8?nimblesessionid=1387539209
 
-#EXTINF:-1 tvg-logo="",ATN Bangla UK
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://app.ncare.live/live-orgin/atnbanglauk-off.stream/live-orgin/atnbanglauk-off.stream/l_8809864_926610120_154434.png?nimblesessionid=1387539209
-
-#EXTINF:-1 tvg-logo="",ATN Bangla UK
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://app.ncare.live/live-orgin/atnbanglauk-off.stream/live-orgin/atnbanglauk-off.stream/l_8809864_926616120_154435.png?nimblesessionid=1387539209
-
-#EXTINF:-1 tvg-logo="",ATN Bangla UK
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://app.ncare.live/live-orgin/atnbanglauk-off.stream/live-orgin/atnbanglauk-off.stream/l_8809864_926622120_154436.png?nimblesessionid=1387539209
-
-#EXTINF:-1 tvg-logo="",ATN Nerws
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://torongoplus-bd.netlify.app/api/live/ch19.m3u8?token=@torongoplus
 
 #EXTINF:-1 tvg-logo="",AXN
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://global.iptvstore.workers.dev/axn/master.m3u8
 
-#EXTINF:-1 tvg-logo="",AXN
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://global.iptvstore.workers.dev/axn/720p.m3u8
-
-#EXTINF:-1 tvg-logo="",AXN
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://global.iptvstore.workers.dev/axn/audio.m3u8
 
 #EXTINF:-1 tvg-logo="",Azan TV
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
@@ -247,10 +169,6 @@ https://drk6xq0vhn.gpcdn.net/hls/b4u_music_720/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://without-subscription.iptv-channels.workers.dev/live/ch32.m3u8?token=@torongoplus
 
-#EXTINF:-1 tvg-logo="",BanglaVision
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://torongoplus-bd.netlify.app/api/live/ch15.m3u8?token=@torongoplus
 
 #EXTINF:-1 tvg-logo="",Barbie Friends
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
@@ -271,26 +189,6 @@ https://amg00793-bbcstudios-amg00793c3-lg-us-2528.playouts.now.amagi.tv/ts-us-w2
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
-
-#EXTINF:-1 tvg-logo="",Bein Sports 1
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streams2.sofast.tv/ptnr-yupptv/title-XTREM-SPORTS-ENG_yupptv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/b86c8b06bdb0fa06960f7e331f77c0aa/0.m3u8?ads.network_name=yupptv&ads.partner=yupptv
-
-#EXTINF:-1 tvg-logo="",Bein Sports 1
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_1/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="",Bein Sports 2
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_2/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="",Bein Sports 3
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cast.aethelcode.workers.dev/proxy/direct?url=http://27.124.71.27/beIN_Sports_3/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="",Bein Sports Xtra
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
